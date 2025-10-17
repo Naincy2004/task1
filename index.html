@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flappy Bird - 4 Controls</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#87CEEB">
+    <meta name="description" content="A Flappy Bird clone with 4 controls: Up, Down, Pause, and Restart">
+</head>
+<body>
+    <div class="game-container">
+        <header>
+            <h1>Flappy Bird - 4 Controls</h1>
+            <div class="score-display">
+                <span>Score: <span id="score">0</span></span>
+                <span>High Score: <span id="highScore">0</span></span>
+            </div>
+        </header>
+        
+        <div class="game-area">
+            <canvas id="gameCanvas" width="400" height="600"></canvas>
+            
+            <div class="game-overlay" id="gameOverlay">
+                <div class="start-screen" id="startScreen">
+                    <h2>Flappy Bird - 4 Controls</h2>
+                    <p>Use these controls:</p>
+                    <div class="controls-info">
+                        <div class="control-item">
+                            <kbd>Space/W/↑</kbd> <span>Flap Up</span>
+                        </div>
+                        <div class="control-item">
+                            <kbd>S/↓</kbd> <span>Dive Down</span>
+                        </div>
+                        <div class="control-item">
+                            <kbd>P</kbd> <span>Pause</span>
+                        </div>
+                        <div class="control-item">
+                            <kbd>R</kbd> <span>Restart</span>
+                        </div>
+                    </div>
+                    <button id="startButton" class="game-button">Press Space to Start</button>
+                </div>
+                
+                <div class="pause-screen" id="pauseScreen" style="display: none;">
+                    <h2>Game Paused</h2>
+                    <p>Press P to resume</p>
+                </div>
+                
+                <div class="game-over-screen" id="gameOverScreen" style="display: none;">
+                    <h2>Game Over!</h2>
+                    <p>Final Score: <span id="finalScore">0</span></p>
+                    <button id="restartButton" class="game-button">Press R to Restart</button>
+                </div>
+            </div>
+        </div>
+        
+        <footer>
+            <div class="controls-help">
+                <p><strong>Controls:</strong> Space/W/↑ (Flap) | S/↓ (Dive) | P (Pause) | R (Restart)</p>
+            </div>
+        </footer>
+    </div>
+    
+    <script src="game.js"></script>
+</body>
+</html>
